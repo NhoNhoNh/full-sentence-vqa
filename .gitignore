@@ -1,0 +1,21 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.db
+
+# Jupyter Notebook & Gradio cache
+.ipynb_checkpoints/
+.gradio/
+
+# OS generated files
+.DS_Store
+Thumbs.db
